@@ -21,10 +21,10 @@ Read the idea behind it: [Your RAG answered confidently. It was wrong.](https://
 
 ### 🛠 Stack
 
-**Backend:** NestJS · Node.js · Express · Python · FastAPI · TypeORM · REST · GraphQL · RabbitMQ · Redis · Amazon SQS
-**AI:** LLM APIs (Claude, OpenAI, Gemini) · RAG · LangGraph · LangChain · pgvector · MCP · evals
-**Frontend:** Next.js · React · TypeScript · TanStack Query
-**Data & cloud:** PostgreSQL · MongoDB · Docker · AWS (EC2, S3, SQS, SNS, RDS) · Vercel
+- **Backend:** NestJS · Node.js · Express · Python · FastAPI · TypeORM · REST · GraphQL · RabbitMQ · Redis · Amazon SQS
+- **AI:** LLM APIs (Claude, OpenAI, Gemini) · RAG · LangGraph · LangChain · pgvector · MCP · evals
+- **Frontend:** Next.js · React · TypeScript · TanStack Query
+- **Data & cloud:** PostgreSQL · MongoDB · Docker · AWS (EC2, S3, SQS, SNS, RDS) · Vercel
 
 ### 📫 Reach me
 
